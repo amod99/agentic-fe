@@ -39,7 +39,7 @@ Demonstrated on the [Criteo Display Advertising](https://www.kaggle.com/c/criteo
 | Notebook | Description |
 |---|---|
 | [`agentic_fe_loop.ipynb`](agentic_fe_loop.ipynb) | Main agentic FE loop — GPT-4o + evolutionary search on Criteo data |
-| [`ft_transformer_criteo.ipynb`](ft_transformer_criteo.ipynb) | FT-Transformer from scratch — feature-as-token architecture with attention map visualization |
+
 
 ---
 
